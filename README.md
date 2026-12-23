@@ -45,7 +45,10 @@ store-agent    # terminal 2
 
 ```bash
 export ANTHROPIC_API_KEY=sk-ant-...   # or OPENAI_API_KEY
+
 ```
+
+Currently using local machine model Qwen3
 
 `AGENT_LLM_PROVIDER=auto` (the default) picks Anthropic, then OpenAI, then the
 **rule-based planner** — a deterministic stand-in that implements the same
